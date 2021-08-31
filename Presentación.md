@@ -8,7 +8,7 @@
 
 <h4>Eder Julian Ardila Cubillos</h4>
 
-<img src="https://github.com/InZuCR/FotosPrueba/blob/main/Eder.png?raw=true" alt="JuveR" width="200px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/Eder.png?raw=true" alt="JuveR" width="200px">
 
 Ingeniero de Sistemas de la Universidad Autónoma de Colombia,especialista en desarrollo de bases de datos de la Universidad Jorge Tadeo Lozano y estudiante de la Maestría en Ingeniería de Sistemas y Computación con énfasis en Ingeniería de Software. Experiencia en el sector de la banca y con experiencia en desarrollo en lenguajes C#, VB, SQL, Reporting services, perl.
 
@@ -31,7 +31,7 @@ Soy Diego Fernando Rizo Gallego, bogotano de 28 años de edad, Ingeniero Mecatr�
 <h4>Ingrid Zulay Casallas Rodríguez</h4>
 
 
-<img src="https://github.com/InZuCR/FotosPrueba/blob/main/foto2.jpg?raw=true" alt="JuveR" width="200px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/foto2.jpg?raw=true" alt="JuveR" width="200px">
 
 Ingeniera electrónica de la Pontificia universidad Javeriana y estudiante de la Maestría en Internet de las Cosas. Interesada en las áreas de energías renovables y automatización de edificios. Apasionada por los temas de sostenibilidad y economía circular.
 
@@ -42,7 +42,7 @@ Ingeniera electrónica de la Pontificia universidad Javeriana y estudiante de la
 
 <h4>Diagrama de casos de uso inicial del proyecto</h4>
 
-<img src="https://github.com/InZuCR/FotosPrueba/blob/main/Diagrama%20Casos%20Uso%20GarrApp.png?raw=true" alt="JuveR" width="400px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/Diagrama%20Casos%20Uso%20GarrApp.png?raw=true" alt="JuveR" width="400px">
 
 <h4>Diagrama de clases inicial del Proyecto</h4>
 
@@ -50,16 +50,14 @@ Ingeniera electrónica de la Pontificia universidad Javeriana y estudiante de la
 
 <h4>Lean Canvas</h4>
 
-<img src="https://github.com/InZuCR/FotosPrueba/blob/main/LeanCanvas.png?raw=true" alt="JuveR" width="700px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/LeanCanvas.png?raw=true" alt="JuveR" width="700px">
 
-Además, puede acceder a nuestro Lean Canvas en el siguiente link:
-
+Además, puede acceder a nuestro Lean Canvas en el siguiente link: 
 [Lean Canvas](https://livejaverianaedu-my.sharepoint.com/:w:/g/personal/ingrid_casallas_javeriana_edu_co/EUkTuX3aGp1OkM-NNO74fYUBgs5Wyt-9KUysL0-Rq_iiPw?e=vfRQ75)
 
 <h4>Prototipo de baja fidelidad</h4>
 
-Puede ver nuestro prototipo de baja fidelidad en el siguiente link:
-
+Puede ver nuestro prototipo de baja fidelidad en el siguiente link: 
 [GarrApp - Prototipo Figma](https://www.figma.com/proto/kvGekY2MDHH6vvOo4erQ9C/GarrApp-pantallas?node-id=344%3A5&starting-point-node-id=344%3A5)
 
 
