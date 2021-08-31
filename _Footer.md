@@ -8,30 +8,32 @@
 
 <h4>Eder Julian Ardila Cubillos</h4>
 
-<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/Eder.png?raw=true" alt="JuveR" width="200px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/Eder.png?raw=true" alt="JuveR" width="130px">
 
 Ingeniero de Sistemas de la Universidad Autónoma de Colombia,especialista en desarrollo de bases de datos de la Universidad Jorge Tadeo Lozano y estudiante de la Maestría en Ingeniería de Sistemas y Computación con énfasis en Ingeniería de Software. Experiencia en el sector de la banca y con experiencia en desarrollo en lenguajes C#, VB, SQL, Reporting services, perl.
 
 <h4>Diego Fernando Rizo Gallego</h4>
 
-<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/Diego.jpeg?raw=true" alt="JuveR" width="200px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/Diego.jpeg?raw=true" alt="JuveR" width="130px">
 
 Soy Diego Fernando Rizo Gallego, bogotano de 28 años de edad, Ingeniero Mecatrónico de la Escuela tecnológica Instituto Técnico Central, Aspirante a magister en el Internet de las Cosas, apasionado por la interacción de la tecnología con el diario vivir de la sociedad.
 
 <h4>Javier Alonso Carrillo Perez</h4>
 
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/foto-jacp.jpg?raw=true" alt="JuveR" width="130px">
 
-<img src="" alt="JuveR" width="200px">
+Ingeniero de Sistemas y estudiante de la Maestría en Internet de las Cosas con experiencia en implementación de sistemas de información y procesos, así como en la administración de las áreas de tecnología informática, administrador Microsoft y Google Cloud Platform.
+
 
 <h4>Damian Camilo Martinez Martinez</h4>
-<img src="" alt="JuveR" width="200px">
-Ingeniero electrónico de la Pontificia universidad Javeriana y estudiante de la Maestría en Ingeniería Electrónica. Con experiencia en el desarrollo, innovación y gestión de proyectos en el sector Bancario y sistemas embebidos e IoT.
 
+<img src="" alt="JuveR" width="130px">
+
+Ingeniero electrónico de la Pontificia universidad Javeriana y estudiante de la Maestría en Ingeniería Electrónica. Con experiencia en el desarrollo, innovación y gestión de proyectos en el sector Bancario y sistemas embebidos e IoT.
 
 <h4>Ingrid Zulay Casallas Rodríguez</h4>
 
-
-<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/foto2.jpg?raw=true" alt="JuveR" width="200px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/foto2.jpg?raw=true" alt="JuveR" width="130px">
 
 Ingeniera electrónica de la Pontificia universidad Javeriana y estudiante de la Maestría en Internet de las Cosas. Interesada en las áreas de energías renovables y automatización de edificios. Apasionada por los temas de sostenibilidad y economía circular.
 
@@ -46,11 +48,11 @@ Ingeniera electrónica de la Pontificia universidad Javeriana y estudiante de la
 
 <h4>Diagrama de clases inicial del Proyecto</h4>
 
-<img src="" alt="JuveR" width="500px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/GarrApp-Diagrama%20de%20Clases.png?raw=true" alt="JuveR" width="800px">
 
 <h4>Lean Canvas</h4>
 
-<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/LeanCanvas.png?raw=true" alt="JuveR" width="700px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/LeanCanvas.png?raw=true" alt="JuveR" width="500px">
 
 Además, puede acceder a nuestro Lean Canvas en el siguiente link: 
 [Lean Canvas](https://livejaverianaedu-my.sharepoint.com/:w:/g/personal/ingrid_casallas_javeriana_edu_co/EUkTuX3aGp1OkM-NNO74fYUBgs5Wyt-9KUysL0-Rq_iiPw?e=vfRQ75)
