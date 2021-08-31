@@ -24,8 +24,8 @@ Soy Diego Fernando Rizo Gallego, bogotano de 28 años de edad, Ingeniero Mecatr�
 <img src="" alt="JuveR" width="200px">
 
 <h4>Damian Camilo Martinez Martinez</h4>
-
 <img src="" alt="JuveR" width="200px">
+Ingeniero electrónico de la Pontificia universidad Javeriana y estudiante de la Maestría en Ingeniería Electrónica. Con experiencia en el desarrollo, innovación y gestión de proyectos en el sector Bancario y sistemas embebidos e IoT.
 
 
 <h4>Ingrid Zulay Casallas Rodríguez</h4>
