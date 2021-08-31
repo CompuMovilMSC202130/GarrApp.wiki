@@ -27,7 +27,7 @@ Ingeniero de Sistemas y estudiante de la Maestría en Internet de las Cosas con 
 
 <h4>Damian Camilo Martinez Martinez</h4>
 
-<img src="" alt="JuveR" width="130px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/Damian.jpeg?raw=true" alt="JuveR" width="130px">
 
 Ingeniero electrónico de la Pontificia universidad Javeriana y estudiante de la Maestría en Ingeniería Electrónica. Con experiencia en el desarrollo, innovación y gestión de proyectos en el sector Bancario y sistemas embebidos e IoT.
 
