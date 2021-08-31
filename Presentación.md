@@ -14,7 +14,7 @@ Ingeniero de Sistemas de la Universidad Autónoma de Colombia,especialista en de
 
 <h4>Diego Fernando Rizo Gallego</h4>
 
-<img src="https://github.com/InZuCR/FotosPrueba/blob/main/Diego.jpeg?raw=true" alt="JuveR" width="200px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/Diego.jpeg?raw=true" alt="JuveR" width="200px">
 
 Soy Diego Fernando Rizo Gallego, bogotano de 28 años de edad, Ingeniero Mecatrónico de la Escuela tecnológica Instituto Técnico Central, Aspirante a magister en el Internet de las Cosas, apasionado por la interacción de la tecnología con el diario vivir de la sociedad.
 
