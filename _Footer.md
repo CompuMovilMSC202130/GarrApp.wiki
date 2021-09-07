@@ -44,7 +44,7 @@ Ingeniera electrónica de la Pontificia universidad Javeriana y estudiante de la
 
 <h4>Diagrama de casos de uso inicial del proyecto</h4>
 
-<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/Diagrama%20Casos%20Uso%20GarrApp.png?raw=true" alt="JuveR" width="400px">
+<img src="https://raw.githubusercontent.com/InZuCR/FotosPrueba2/7f90ae29e22633ea6586d4ec99a4b14a7d1ea93f/CasosUsoGarrApp.svg" alt="JuveR" width="600px">
 
 <h4>Diagrama de clases inicial del Proyecto</h4>
 
