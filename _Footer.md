@@ -60,8 +60,7 @@ Además, puede acceder a nuestro Lean Canvas en el siguiente link:
 <h4>Prototipo de baja fidelidad</h4>
 
 Puede ver nuestro prototipo de baja fidelidad en el siguiente link: 
-[GarrApp - Prototipo Figma](https://www.figma.com/proto/kvGekY2MDHH6vvOo4erQ9C/GarrApp-pantallas?node-id=344%3A5&starting-point-node-id=344%3A5)
-
+[GarrApp - Prototipo Figma](https://www.figma.com/proto/bmEwcpPp5Ym1TAu7aef1AQ/GarrApp-pantallas-Correcciones?node-id=344%3A5&scaling=scale-down&page-id=312%3A2&starting-point-node-id=344%3A5)
 
 
 
