@@ -48,7 +48,7 @@ Ingeniera electrónica de la Pontificia universidad Javeriana y estudiante de la
 
 <h4>Diagrama de clases inicial del Proyecto</h4>
 
-<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/GarrApp-Diagrama%20de%20Clases.png?raw=true" alt="JuveR" width="800px">
+<img src="https://raw.githubusercontent.com/InZuCR/FotosPrueba2/6b4acdd4cc5331ce49c67b49c17cfca3294aeaa1/DiagramaClasesGarrApp.drawio.svg" alt="JuveR" width="800px">
 
 <h4>Lean Canvas</h4>
 
