@@ -18,13 +18,6 @@ Ingeniero de Sistemas de la Universidad Autónoma de Colombia,especialista en de
 
 Soy Diego Fernando Rizo Gallego, bogotano de 28 años de edad, Ingeniero Mecatrónico de la Escuela tecnológica Instituto Técnico Central, Aspirante a magister en el Internet de las Cosas, apasionado por la interacción de la tecnología con el diario vivir de la sociedad.
 
-<h4>Javier Alonso Carrillo Perez</h4>
-
-<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/foto-jacp.jpg?raw=true" alt="JuveR" width="130px">
-
-Ingeniero de Sistemas y estudiante de la Maestría en Internet de las Cosas con experiencia en implementación de sistemas de información y procesos, así como en la administración de las áreas de tecnología informática, administrador Microsoft y Google Cloud Platform.
-
-
 <h4>Damian Camilo Martinez Martinez</h4>
 
 <img src="https://github.com/InZuCR/FotosPrueba2/blob/main/Damian.jpeg?raw=true" alt="JuveR" width="130px">
