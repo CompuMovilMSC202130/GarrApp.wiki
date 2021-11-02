@@ -35,13 +35,13 @@ Ingeniera electrónica de la Pontificia universidad Javeriana y estudiante de la
 <h3>Entregables:</h3>
 
 
-<h4>Diagrama de casos de uso inicial del proyecto</h4>
+<h4>Diagrama de casos de uso del proyecto</h4>
 
-<img src="https://raw.githubusercontent.com/InZuCR/FotosPrueba2/7f90ae29e22633ea6586d4ec99a4b14a7d1ea93f/CasosUsoGarrApp.svg" alt="JuveR" width="600px">
+![](https://user-images.githubusercontent.com/72586768/139959624-50eac300-52a7-4f16-828d-26b687588e3a.png)
 
-<h4>Diagrama de clases inicial del Proyecto</h4>
+<h4>Diagrama de clases del Proyecto</h4>
 
-<img src="https://raw.githubusercontent.com/InZuCR/FotosPrueba2/6b4acdd4cc5331ce49c67b49c17cfca3294aeaa1/DiagramaClasesGarrApp.drawio.svg" alt="JuveR" width="800px">
+![](https://user-images.githubusercontent.com/72586768/139959718-6bcb6124-6bf9-4a79-9fef-fad9b773f7ad.png)
 
 <h4>Lean Canvas</h4>
 
