@@ -45,7 +45,7 @@ Ingeniera electrónica de la Pontificia universidad Javeriana y estudiante de la
 
 <h4>Lean Canvas</h4>
 
-<img src="https://raw.githubusercontent.com/InZuCR/FotosPrueba2/b1a474351f203b4133f6e9290db6a46839287a8f/CanvasGarrapp.svg" alt="JuveR" width="800px">
+<img src="https://github.com/InZuCR/FotosPrueba2/blob/main/canvasnuevo.svg" alt="JuveR" width="800px">
 
 Además, puede acceder a nuestro Lean Canvas en el siguiente link: 
 [Lean Canvas](https://livejaverianaedu-my.sharepoint.com/:b:/g/personal/ingrid_casallas_javeriana_edu_co/Eeip0HSRmohGmV0O-qMO714BzvfoeWBUpdXoE44491H9gQ?e=6NxzEd)
