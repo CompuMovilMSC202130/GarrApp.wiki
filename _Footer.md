@@ -37,11 +37,11 @@ Ingeniera electrónica de la Pontificia universidad Javeriana y estudiante de la
 
 <h4>Diagrama de casos de uso del proyecto</h4>
 
-![](https://github.com/InZuCR/FotosPrueba2/blob/main/Diagrama%20Casos%20Uso%20GarrApp-Diagrama%20Casos%20de%20Uso.drawio.svg)
+![](https://github.com/InZuCR/FotosPrueba2/blob/main/casosfinal.svg)
 
 <h4>Diagrama de clases del Proyecto</h4>
 
-![](https://github.com/InZuCR/FotosPrueba2/blob/main/Diagrama%20Casos%20Uso%20GarrApp-Page-5.drawio.svg)
+![](https://github.com/InZuCR/FotosPrueba2/blob/main/clasesfinal.svg)
 
 <h4>Lean Canvas</h4>
 
